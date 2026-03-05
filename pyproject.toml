@@ -19,7 +19,7 @@ license.text = "MIT"
 readme = "README.md"
 
 [project.urls]
-Homepage = "https://github.com/tree-sitter/tree-sitter-tree_sitter_vb_dotnet"
+Homepage = "https://github.com/tree-sitter/tree-sitter-vb-dotnet"
 
 [project.optional-dependencies]
 core = ["tree-sitter~=0.24"]
